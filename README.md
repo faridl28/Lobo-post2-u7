@@ -77,6 +77,8 @@ Respuesta `200 OK`:
   { "id": 3, "nombre": "Teclado", "descripcion": "Teclado mecánico TKL", "precio": 89.99 }
 ]
 ```
+<img width="1282" height="700" alt="image" src="https://github.com/user-attachments/assets/0051f6a9-c1e6-4c66-bff5-12adfe049437" />
+
 
 ### POST — Crear producto
 ```
@@ -95,6 +97,8 @@ Respuesta `201 Created`:
 ```json
 { "id": 4, "nombre": "Monitor", "descripcion": "Monitor 27 pulgadas 4K", "precio": 499.99 }
 ```
+<img width="1289" height="717" alt="image" src="https://github.com/user-attachments/assets/4d5d2c06-12b3-4fdb-83fe-ef1a0c3ab797" />
+
 
 ### PUT — Actualizar producto
 ```
@@ -113,11 +117,15 @@ Respuesta `200 OK`:
 ```json
 { "id": 4, "nombre": "Monitor Curvo", "descripcion": "Monitor curvo 32 pulgadas QHD", "precio": 699.99 }
 ```
+<img width="1286" height="719" alt="image" src="https://github.com/user-attachments/assets/be4a60bc-1e29-483b-992d-2695d1039856" />
+
 
 ### DELETE — Eliminar producto
 ```
 DELETE http://localhost:8081/api/productos/4
 ```
+<img width="1289" height="718" alt="image" src="https://github.com/user-attachments/assets/4473abcc-0b27-4234-8f7f-a7cdedb1131c" />
+
 Respuesta `204 No Content` (sin cuerpo)
 
 ### GET — ID inexistente
@@ -128,6 +136,8 @@ Respuesta `404 Not Found`:
 ```json
 { "error": "Producto no encontrado: 999" }
 ```
+<img width="1282" height="678" alt="image" src="https://github.com/user-attachments/assets/a5f6228d-ca2a-441f-af7f-12494d30c1f7" />
+
 
 ---
 
